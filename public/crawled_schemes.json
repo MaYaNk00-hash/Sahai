@@ -1,0 +1,36 @@
+[
+  {
+    "id": "scheme-001",
+    "name": "Credit Guarantee Scheme (CGTMSE)",
+    "description": "Collateral-free credit to micro and small enterprises.",
+    "eligibility": {
+      "sectors": [
+        "Manufacturing",
+        "Services"
+      ],
+      "turnoverMax": 500000000,
+      "enterpriseType": [
+        "Micro",
+        "Small"
+      ]
+    },
+    "benefits": "Guarantee cover up to 85% for loans up to Rs. 200 lakh.",
+    "lastUpdated": "2026-07-10T05:20:50.959Z"
+  },
+  {
+    "id": "scheme-002",
+    "name": "Prime Minister's Employment Generation Programme (PMEGP)",
+    "description": "Credit-linked subsidy program for generating employment.",
+    "eligibility": {
+      "sectors": [
+        "All"
+      ],
+      "turnoverMax": null,
+      "enterpriseType": [
+        "New"
+      ]
+    },
+    "benefits": "Subsidy up to 35% of project cost.",
+    "lastUpdated": "2026-07-10T05:20:50.960Z"
+  }
+]
