@@ -1,0 +1,132 @@
+[
+  {
+    "id": "cgtmse",
+    "name": "Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE)",
+    "authority": "Ministry of MSME / SIDBI",
+    "description": "Provides collateral-free credit guarantee cover to banks and NBFCs lending to micro and small enterprises, so businesses can get loans without pledging property.",
+    "benefits": "Guarantee cover up to 85% for loans up to Rs. 5 crore, removing the need for collateral or a third-party guarantee.",
+    "eligibility": {
+      "sectors": ["Manufacturing", "Services", "Trading"],
+      "enterpriseCategories": ["Micro", "Small"],
+      "requiresUdyam": true
+    },
+    "requiredDocuments": ["Udyam Registration Certificate", "Loan application", "Business plan"],
+    "applyUrl": "https://www.cgtmse.in/",
+    "sourceUrl": "https://www.cgtmse.in/",
+    "lastVerified": "2026-05-10"
+  },
+  {
+    "id": "pmegp",
+    "name": "Prime Minister's Employment Generation Programme (PMEGP)",
+    "authority": "Ministry of MSME / KVIC",
+    "description": "A credit-linked subsidy programme to help new micro-enterprises get set up and generate self-employment.",
+    "benefits": "Subsidy of 15–35% of project cost (higher for special categories and rural areas); balance financed as a bank loan.",
+    "eligibility": {
+      "sectors": ["Manufacturing", "Services"],
+      "enterpriseCategories": ["Micro"],
+      "maxYearsOperating": 0,
+      "maxTurnoverInr": 500000000
+    },
+    "requiredDocuments": ["Project report", "Identity & address proof", "Educational certificate (if applicable)"],
+    "applyUrl": "https://www.kviconline.gov.in/pmegpeportal/",
+    "sourceUrl": "https://www.kviconline.gov.in/pmegpeportal/",
+    "lastVerified": "2026-04-22"
+  },
+  {
+    "id": "standup-india",
+    "name": "Stand-Up India Scheme",
+    "authority": "Department of Financial Services, Ministry of Finance",
+    "description": "Facilitates bank loans for greenfield enterprises set up by SC/ST and women entrepreneurs.",
+    "benefits": "Bank loans between Rs. 10 lakh and Rs. 1 crore for a new (greenfield) enterprise.",
+    "eligibility": {
+      "sectors": ["Manufacturing", "Services", "Trading"],
+      "maxYearsOperating": 0,
+      "ownerCategories": ["sc_st", "women"]
+    },
+    "requiredDocuments": ["Identity & caste/category proof", "Business plan", "Address proof"],
+    "applyUrl": "https://www.standupmitra.in/",
+    "sourceUrl": "https://www.standupmitra.in/",
+    "lastVerified": "2026-03-30"
+  },
+  {
+    "id": "clcss",
+    "name": "Credit Linked Capital Subsidy Scheme (CLCSS)",
+    "authority": "Ministry of MSME",
+    "description": "Helps micro and small manufacturing enterprises upgrade technology and machinery.",
+    "benefits": "Upfront capital subsidy of 15% on institutional finance for approved machinery, up to Rs. 1 crore loan.",
+    "eligibility": {
+      "sectors": ["Manufacturing"],
+      "enterpriseCategories": ["Micro", "Small"],
+      "requiresUdyam": true
+    },
+    "requiredDocuments": ["Udyam Registration Certificate", "Machinery quotation", "Loan sanction letter"],
+    "applyUrl": "https://www.msme.gov.in/",
+    "sourceUrl": "https://www.msme.gov.in/",
+    "lastVerified": "2026-02-14"
+  },
+  {
+    "id": "gst-composition",
+    "name": "GST Composition Scheme",
+    "authority": "Goods and Services Tax Network (GSTN)",
+    "description": "A simplified GST compliance option for small taxpayers — pay tax at a flat rate on turnover and file quarterly instead of monthly.",
+    "benefits": "Lower, flat-rate GST liability and drastically simplified quarterly return filing (CMP-08 + GSTR-4 annually).",
+    "eligibility": {
+      "sectors": ["Manufacturing", "Trading", "Services"],
+      "requiresGst": true,
+      "maxTurnoverInr": 15000000
+    },
+    "requiredDocuments": ["GST Registration Certificate", "Form CMP-02"],
+    "applyUrl": "https://www.gst.gov.in/",
+    "sourceUrl": "https://www.gst.gov.in/",
+    "lastVerified": "2026-06-01"
+  },
+  {
+    "id": "zed-certification",
+    "name": "ZED (Zero Defect Zero Effect) Certification Scheme",
+    "authority": "Ministry of MSME / QCI",
+    "description": "Subsidised quality and environmental certification for manufacturing MSMEs to improve product quality and export readiness.",
+    "benefits": "Up to 80% subsidy on certification cost depending on enterprise category.",
+    "eligibility": {
+      "sectors": ["Manufacturing"],
+      "enterpriseCategories": ["Micro", "Small", "Medium"],
+      "requiresUdyam": true
+    },
+    "requiredDocuments": ["Udyam Registration Certificate", "Factory/unit details"],
+    "applyUrl": "https://zed.msme.gov.in/",
+    "sourceUrl": "https://zed.msme.gov.in/",
+    "lastVerified": "2026-01-18"
+  },
+  {
+    "id": "mudra-loan",
+    "name": "Pradhan Mantri MUDRA Yojana (PMMY)",
+    "authority": "MUDRA / Ministry of Finance",
+    "description": "Collateral-free micro-credit for non-corporate, non-farm small and micro enterprises under Shishu, Kishor, and Tarun categories.",
+    "benefits": "Loans up to Rs. 10 lakh without collateral, tiered by business maturity.",
+    "eligibility": {
+      "sectors": ["Manufacturing", "Services", "Trading"],
+      "enterpriseCategories": ["Micro"],
+      "maxTurnoverInr": 50000000
+    },
+    "requiredDocuments": ["Identity & address proof", "Business proof", "Passport-size photo"],
+    "applyUrl": "https://www.mudra.org.in/",
+    "sourceUrl": "https://www.mudra.org.in/",
+    "lastVerified": "2026-05-27"
+  },
+  {
+    "id": "interest-subvention",
+    "name": "Interest Equalisation Scheme for MSME Exporters",
+    "authority": "Reserve Bank of India / DGFT",
+    "description": "Reduces the effective interest rate on pre- and post-shipment export credit for MSME exporters.",
+    "benefits": "2% interest equalisation (subvention) on eligible export credit.",
+    "eligibility": {
+      "sectors": ["Manufacturing"],
+      "enterpriseCategories": ["Micro", "Small"],
+      "requiresGst": true,
+      "requiresUdyam": true
+    },
+    "requiredDocuments": ["GST Registration", "Udyam Registration", "Export order / IEC code"],
+    "applyUrl": "https://www.rbi.org.in/",
+    "sourceUrl": "https://www.rbi.org.in/",
+    "lastVerified": "2025-11-09"
+  }
+]
